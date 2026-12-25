@@ -84,7 +84,7 @@ h2,h3{color:#202938!important}
 .balance.simple-balance{background:#eef5ff!important;color:#173c72!important;border:1px solid #cfe0ff!important;border-radius:10px!important;box-shadow:none!important;padding:11px 10px!important;margin:0 0 8px!important;font-size:24px!important}
 .simple-balance small{color:#385d8d!important;letter-spacing:0!important}
 .simple-dashboard{padding-top:8px!important}
-.main-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:0 0 10px;position:relative}
+.main-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:0 0 10px;position:relative}
 .nav-tile{min-width:0;min-height:70px;border:1px solid #cfe0f8;border-radius:9px;background:#f7fbff;padding:7px 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;color:#24344a;font-family:Arial,sans-serif;font-weight:700;font-size:clamp(10px,2.9vw,12px);line-height:1.15;cursor:pointer;white-space:normal;overflow-wrap:anywhere}
 .nav-icon{display:flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:7px;font-size:20px;font-weight:800;line-height:1}
 .nav-income .nav-icon{background:#d8eaff;color:#0756b5}.nav-expense .nav-icon{background:#e2efff;color:#155db0}.nav-debt .nav-icon{background:#dcecff;color:#0756b5;font-size:13px}.nav-history .nav-icon{background:#d8eaff;color:#0756b5;font-size:19px}
@@ -357,7 +357,7 @@ input:focus,select:focus,textarea:focus{outline:none!important;border-color:#2a9
 .simple-account .muted{font-size:12px!important;color:#718096!important}
 .simple-account .business-name{font-size:21px!important;color:#243b53!important;font-weight:850!important;line-height:1.25!important;margin:5px 0 7px!important}
 /* Tombol menu utama berubah dari kapsul tipis menjadi empat kartu yang mudah dikenali */
-.main-nav{position:relative!important;left:auto!important;bottom:auto!important;transform:none!important;width:100%!important;margin:0 0 13px!important;padding:0!important;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.main-nav{position:relative!important;left:auto!important;bottom:auto!important;transform:none!important;width:100%!important;margin:0 0 13px!important;padding:0!important;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 .nav-tile{min-width:0!important;min-height:78px!important;padding:9px 3px!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:7px!important;border:1px solid #e6e3dd!important;border-radius:14px!important;background:#fff!important;color:#34495e!important;box-shadow:0 4px 12px rgba(36,59,83,.045)!important;font-size:10px!important;line-height:1.15!important;font-weight:800!important;white-space:normal!important}
 .nav-icon{width:31px!important;height:31px!important;display:flex!important;align-items:center!important;justify-content:center!important;border-radius:10px!important;font-size:19px!important;background:#e4f4f0!important;color:#237c72!important}
 .nav-income .nav-icon{background:#e0f4eb!important;color:#21845e!important}
@@ -414,7 +414,7 @@ input:focus,select:focus,textarea:focus{border-color:#9873ad!important;box-shado
 .btn.small{min-height:31px!important;padding:6px 9px!important;border-radius:9px!important;font-size:10px!important}
 .grid{gap:9px!important}
 .grid .btn{min-height:54px!important;border-radius:15px!important;line-height:1.25!important}
-.main-nav{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important;margin:0 0 14px!important;position:relative!important;left:auto!important;bottom:auto!important;transform:none!important;width:100%!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;backdrop-filter:none!important}
+.main-nav{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:9px!important;margin:0 0 14px!important;position:relative!important;left:auto!important;bottom:auto!important;transform:none!important;width:100%!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;backdrop-filter:none!important}
 .nav-tile{display:flex!important;flex-direction:row!important;justify-content:flex-start!important;align-items:center!important;text-align:left!important;gap:10px!important;min-height:66px!important;padding:10px 12px!important;border:1px solid #e8dce9!important;border-radius:16px!important;background:#fffdf9!important;color:#392643!important;box-shadow:0 4px 12px #39264308!important;font-size:11px!important;font-weight:800!important;line-height:1.2!important;white-space:normal!important}
 .nav-icon{flex:0 0 36px!important;width:36px!important;height:36px!important;border-radius:12px!important;background:#f2e8f5!important;color:#704c80!important;display:flex!important;align-items:center!important;justify-content:center!important}
 .nav-tile:active{transform:scale(.98)!important}
@@ -453,6 +453,194 @@ input:focus,select:focus,textarea:focus{border-color:#9873ad!important;box-shado
 .profit-recommend-panel{padding-top:1px}.profit-recommend-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.profit-recommend{min-width:0;padding:10px 5px;border:1px solid #d5e5f8;border-radius:13px;background:#fff;text-align:center;display:flex;flex-direction:column;align-items:center;gap:5px;color:#17304f}.profit-recommend small{font-size:9px;color:#607b9b;line-height:1.25}.profit-recommend strong{font-size:clamp(11px,3vw,14px);overflow-wrap:anywhere;color:#0756b5}.profit-recommend span{font-size:9px;color:#7288a2}.profit-recommend.selected{border-color:#1266d6;background:#e6f1ff;box-shadow:0 0 0 2px #1266d614}.profit-note{font-size:10px;color:#829096;line-height:1.4;margin-top:9px}
 @media(max-width:360px){.profit-results{padding:10px;border-radius:18px}.profit-purchase-total{padding:10px}.profit-purchase-total>strong{font-size:14px}.profit-stat{padding:9px 7px}.profit-stat .profit-label{font-size:10px}.profit-need-row{padding:8px 6px}.profit-need-price{font-size:11px}.profit-recommend-grid{gap:4px}.profit-recommend{padding:9px 3px}}
 
+
+/* Pengaturan filter Riwayat */
+.history-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:5px}
+.history-heading h2{margin:0;font-size:18px}
+.history-filter-wrap{position:relative;flex-shrink:0}
+.history-gear{width:38px;height:38px;border:1px solid #dbe2e8;border-radius:10px;background:#f7f9fc;color:#244b85;font-size:21px;display:grid;place-items:center}
+.history-filter-menu{position:absolute;z-index:30;right:0;top:43px;width:min(310px,calc(100vw - 42px));max-height:72vh;overflow:auto;background:#fff;border:1px solid #dce3eb;border-radius:12px;padding:11px;box-shadow:0 8px 24px #172b4d26}
+.history-filter-menu[hidden]{display:none!important}
+.history-filter-menu h3{font-size:14px;margin:0 0 8px}
+.filter-checks{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:9px}
+.filter-check{display:flex;align-items:center;gap:6px;margin:0;padding:7px;border:1px solid #e0e6ed;border-radius:8px;font-size:12px;font-weight:700}
+.filter-check input{width:16px;height:16px;margin:0;flex-shrink:0}
+.filter-search-block{border-top:1px solid #edf0f4;padding-top:7px;margin-top:7px}
+.filter-search-block label{font-size:12px;margin:0 0 4px}
+.filter-search-block input{padding:8px;font-size:16px}
+.filter-suggestions{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px;max-height:105px;overflow:auto}
+.filter-suggestion{width:auto!important;margin:0!important;padding:6px 9px!important;border:1px solid #d7e3f6!important;border-radius:8px!important;background:#f1f6ff!important;color:#184c92!important;font-size:12px!important;font-weight:700}
+.filter-actions{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px;margin-top:10px}
+.filter-actions .btn{font-size:12px;padding:9px 5px;margin:0}
+.history-filter-summary{font-size:12px;color:#536171;background:#f4f7fb;border-radius:8px;padding:8px;margin:8px 0}
+.history-filter-results .history{padding:9px 0}
+
+
+
+/* PERBAIKAN NAVIGASI BAWAH DAN LAPISAN MENU POP-UP */
+html{scroll-padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))!important}
+body{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))!important}
+.app{padding-bottom:0!important;overflow:visible!important}
+.main-nav{
+  position:fixed!important;left:50%!important;right:auto!important;top:auto!important;
+  bottom:calc(8px + env(safe-area-inset-bottom,0px))!important;
+  transform:translateX(-50%)!important;width:min(calc(100% - 20px),560px)!important;
+  margin:0!important;padding:6px!important;display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:4px!important;
+  z-index:2147483000!important;isolation:isolate!important;
+  border:1px solid #e4dfe8!important;border-radius:18px!important;
+  background:rgba(255,253,249,.98)!important;
+  box-shadow:0 7px 24px rgba(48,40,58,.18)!important;
+  backdrop-filter:blur(12px)!important;-webkit-backdrop-filter:blur(12px)!important;
+}
+.nav-tile{
+  min-width:0!important;min-height:52px!important;height:auto!important;margin:0!important;
+  padding:5px 2px!important;display:flex!important;flex-direction:column!important;
+  align-items:center!important;justify-content:center!important;gap:3px!important;
+  border:1px solid transparent!important;border-radius:12px!important;
+  background:transparent!important;box-shadow:none!important;color:#514257!important;
+  font-size:clamp(9px,2.8vw,11px)!important;line-height:1.1!important;
+  white-space:normal!important;overflow-wrap:anywhere!important;
+}
+.nav-tile.active{background:#f0e8f4!important;border-color:#dfcfe8!important;color:#392643!important}
+.nav-tile.active .nav-icon{box-shadow:0 0 0 2px #d9c4e4!important}
+.nav-icon{flex:0 0 auto!important}
+.quick-menu-wrap,.history-filter-wrap,.unit-picker{z-index:2147482000!important}
+.quick-menu,.history-filter-menu,.unit-picker-menu{
+  z-index:2147483001!important;isolation:isolate!important;pointer-events:auto!important;
+  max-width:calc(100vw - 20px)!important;
+}
+.quick-menu{max-height:min(70vh,420px)!important;overflow-y:auto!important;overscroll-behavior:contain!important}
+.history-filter-menu{max-height:calc(100dvh - 30px)!important;overscroll-behavior:contain!important}
+.unit-picker-menu{max-height:min(45vh,220px)!important;overscroll-behavior:contain!important}
+@media(max-width:380px){
+ body{padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))!important}
+ .main-nav{width:calc(100% - 14px)!important;bottom:calc(5px + env(safe-area-inset-bottom,0px))!important;padding:4px!important;gap:2px!important}
+ .nav-tile{min-height:48px!important;padding:4px 1px!important;font-size:9px!important;border-radius:10px!important}
+ .nav-icon{width:24px!important;height:24px!important;font-size:16px!important}
+}
+
+
+/* Penyempurnaan khusus: lingkaran ikon aktif, biodata tetap di atas, dan riwayat gabungan. */
+.nav-tile.active{
+  background:transparent!important;
+  border-color:transparent!important;
+  box-shadow:none!important;
+  color:#514257!important;
+}
+.nav-tile.active .nav-icon{
+  background:#eadcf4!important;
+  color:#74449a!important;
+  box-shadow:0 0 0 2px #d9c4e4!important;
+}
+/* Biodata akun tetap pada posisi yang sama saat konten halaman digulir. */
+.simple-dashboard{padding-top:0!important}
+.simple-dashboard>.simple-account{
+  position:fixed!important;
+  background:#fff!important;
+  opacity:1!important;
+  isolation:isolate!important;
+  overflow:hidden!important;
+  contain:paint!important;
+  z-index:2147482500!important;
+  top:6px!important;
+  left:50%!important;
+  transform:translateX(-50%)!important;
+  width:min(calc(100% - 20px),536px)!important;
+  margin:0!important;
+  padding:8px 11px!important;
+  border-radius:12px!important;
+  box-shadow:0 3px 12px rgba(35,55,80,.08)!important;
+}
+.simple-dashboard>.simple-account .muted{margin-top:2px!important;line-height:1.25!important}
+.simple-dashboard>.simple-account .business-name{margin:2px 0 3px!important;line-height:1.2!important}
+.simple-dashboard>#mainContent{padding-top:112px!important;min-width:0;position:relative;z-index:1}
+@media(max-width:380px){
+  .simple-dashboard>.simple-account{top:4px!important;width:calc(100% - 12px)!important;padding:7px 9px!important}
+  .simple-dashboard>.simple-account .business-name{font-size:16px!important}
+  .simple-dashboard>#mainContent{padding-top:106px!important}
+}
+
+/* Tombol kembali pada tampilan utama dihapus sesuai permintaan. */
+.back:not(.account-back){display:none!important}
+.simple-dashboard>.simple-account{background:#fff!important;isolation:isolate!important;overflow:hidden!important;contain:paint!important}
+.simple-dashboard>.simple-account>*{position:relative;z-index:1}
+
+
+.history-current-balance{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px;padding:12px 2px 2px;border-top:1px solid #e5e9e7;color:#243b53;font-size:14px}
+.history-current-balance strong{font-size:17px;color:#176b63;text-align:right;overflow-wrap:anywhere}
+
+
+/* Perubahan tampilan utama: saldo menyatu dengan biodata dan tombol tersusun 3+1. */
+.simple-account .account-balance{
+  display:flex!important;align-items:baseline!important;gap:6px!important;
+  margin:4px 0 0!important;color:#243b53!important;font-size:14px!important;
+  line-height:1.25!important;flex-wrap:wrap!important;overflow-wrap:anywhere!important;
+}
+.simple-account .account-balance span{font-weight:800!important;font-size:14px!important}
+.simple-account .account-balance strong{
+  color:#176b63!important;font-size:15px!important;font-weight:850!important;
+  font-variant-numeric:tabular-nums!important;letter-spacing:.15px!important;
+}
+.simple-tool-row{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:7px!important}
+.simple-tool-row .btn{min-width:0!important;width:100%!important;min-height:45px!important;padding:9px 4px!important;font-size:11px!important;line-height:1.2!important;white-space:normal!important;overflow-wrap:anywhere!important}
+.simple-tool-row .btn:last-child{grid-column:1/-1!important;min-height:43px!important}
+.simple-tool-row .dashboard-history{background:#21845e!important;color:#fff!important;border:1px solid #21845e!important;font-size:12px!important;font-weight:800!important;border-radius:12px!important;box-shadow:0 4px 0 rgba(22,101,69,.14)!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:7px!important}
+.simple-tool-row .dashboard-history span{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:23px;height:23px;border-radius:7px;background:#fff2!important;color:#fff!important;font-size:16px!important}
+.balance.simple-balance{display:none!important}
+@media(max-width:360px){
+ .simple-tool-row{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:5px!important}
+ .simple-tool-row .btn{font-size:10px!important;padding:9px 2px!important;min-height:43px!important}
+ .simple-tool-row .profit-button{font-size:11px!important}
+ .simple-account .account-balance,.simple-account .account-balance span{font-size:13px!important}
+ .simple-account .account-balance strong{font-size:14px!important}
+}
+
+
+/* Koreksi biodata agar mengikuti alur halaman dan tidak menutupi konten. */
+.simple-dashboard>.simple-account{position:relative!important;top:auto!important;left:auto!important;transform:none!important;width:100%!important;z-index:2!important;margin:0 0 14px!important;cursor:pointer!important;contain:layout style!important;overflow:visible!important}
+.simple-dashboard>#mainContent{padding-top:0!important;margin-top:0!important;position:relative!important;z-index:1!important}
+.simple-account:focus-visible{outline:2px solid #6550a4;outline-offset:2px}
+.finance-profile-page{max-width:560px;margin:0 auto;padding:12px 12px 24px!important}
+.profile-back{display:inline-flex!important;margin:0 0 11px!important}
+.profile-hero{padding:19px 17px 17px;border-radius:19px;background:linear-gradient(145deg,#392643,#59406b 65%,#78618a);color:#fff;box-shadow:0 8px 20px #3926431c;margin-bottom:13px;overflow:hidden}
+.profile-kicker{font-size:10px;letter-spacing:1.4px;font-weight:800;color:#e4d5ec;margin-bottom:7px}
+.profile-hero h2{font-size:23px!important;line-height:1.2!important;color:#fff!important;margin:0 0 5px!important;overflow-wrap:anywhere}
+.profile-owner{font-size:13px;color:#f0e8f4;margin-bottom:14px}
+.profile-info{display:grid;grid-template-columns:105px minmax(0,1fr);gap:8px 10px;padding-top:12px;border-top:1px solid #ffffff2e;font-size:12px}
+.profile-info span{color:#dfd2e6}.profile-info strong{font-weight:700;overflow-wrap:anywhere;text-align:right}
+.profile-section{padding:14px 13px;border:1px solid #e8e0ea;border-radius:16px;background:#fffdf9;margin-bottom:12px}
+.profile-section h3{font-size:15px!important;margin:0 0 11px!important;color:#392643!important}
+.profile-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.profile-metric{min-width:0;border:1px solid #eee6ef;border-radius:12px;padding:11px 10px;background:#fff;overflow:hidden}
+.profile-metric:last-child{grid-column:1/-1;background:#f8f3fa;border-color:#e7dced}
+.profile-metric-top{display:flex;align-items:center;justify-content:space-between;gap:5px;margin-bottom:9px;color:#6c6273;font-size:11px;font-weight:700;line-height:1.25}
+.profile-metric strong{display:block;font-size:clamp(15px,4.1vw,19px);line-height:1.25;font-weight:850;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.profile-eye{flex:0 0 27px;width:27px;height:27px;border:1px solid #e8dfec;border-radius:8px;background:#f7f0fa;color:#6e4c80;font-size:15px;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}
+.profile-note{font-size:10px;color:#888091;line-height:1.45;margin:9px 1px 0}
+.profile-chart-card{padding-bottom:11px}.profile-chart-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}.profile-chart-heading h3{margin-bottom:3px!important}.profile-chart-heading p{font-size:10px;color:#85808a;line-height:1.4;margin:0;max-width:210px}
+.profile-period{display:flex;flex-shrink:0;gap:3px;padding:3px;border-radius:9px;background:#f2edf4}.profile-period button{border:0;border-radius:7px;background:transparent;color:#6f6177;font-size:10px;font-weight:800;padding:7px 8px;white-space:nowrap}.profile-period button.selected{background:#392643;color:#fff}
+.profile-legend{display:flex;gap:14px;align-items:center;font-size:11px;color:#665d6d;margin:13px 0 5px}.profile-legend span{display:flex;align-items:center;gap:5px}.profile-legend i{width:9px;height:9px;border-radius:50%;display:inline-block}.legend-income{background:#20866d}.legend-expense{background:#e17b53}
+.profile-chart-empty{min-height:130px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px 14px;color:#8b8290;font-size:12px;background:#faf7fb;border-radius:10px;border:1px dashed #e4dbe7}
+.profile-footer{text-align:center;color:#958b99;font-size:10px;padding:3px 0 0}
+@media(max-width:360px){.profile-hero{padding:16px 13px}.profile-hero h2{font-size:20px!important}.profile-info{grid-template-columns:86px minmax(0,1fr);gap:7px 8px}.profile-section{padding:12px 10px}.profile-metrics{gap:6px}.profile-metric{padding:9px 8px}.profile-metric-top{font-size:10px}.profile-eye{width:25px;height:25px;flex-basis:25px}.profile-chart-heading{display:block}.profile-period{margin-top:9px;width:max-content}.profile-period button{padding:7px 10px}}
+
+
+/* Grafik profil: pemilih bulan berada di kanan atas, di dalam area ungu. */
+.profile-back{display:inline-flex!important;align-items:center;justify-content:flex-start;gap:7px;min-height:36px;padding:8px 11px!important;border-radius:9px!important;background:#e8edf2!important;color:#243b53!important;border:1px solid #dce3e9!important;font-size:12px!important;font-weight:800!important;text-decoration:none!important}
+.profile-chart-heading{align-items:flex-start!important}
+.profile-period{margin-left:auto;align-items:center;background:#eee5f4!important;border:1px solid #dfd0e8;min-height:34px}
+.profile-period .profile-month-button{background:#392643!important;color:#fff!important;border:0;border-radius:7px;padding:8px 11px;font-size:11px;font-weight:800;white-space:nowrap;min-height:30px}
+.profile-month-input{width:66px;height:31px;border:1px solid #bda6cc;border-radius:7px;background:#fff;color:#392643;font-weight:800;font-size:13px;text-align:center;padding:3px;outline-color:#6550a4}
+.profile-swipe-area{width:100%;max-width:100%;min-width:0;overflow-x:auto;overflow-y:hidden;touch-action:pan-x pan-y;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#d8c8e1 transparent}.profile-chart-inner{width:max-content;min-width:100%}.profile-chart-inner svg{display:block;height:auto;max-width:none}
+.profile-week-indicator{text-align:center;font-size:10px;color:#796a82;margin-top:5px}
+@media(max-width:360px){.profile-chart-heading{display:flex!important;gap:6px!important}.profile-chart-heading>div:first-child{min-width:0}.profile-chart-heading p{font-size:9px}.profile-period{margin-top:0!important}.profile-period .profile-month-button{padding:7px 8px}.profile-month-input{width:54px}}
+
+
+
+
+
+.account-back{display:inline-flex!important;align-items:center;gap:7px;background:#e8edf2!important;color:#243b53!important;border:1px solid #dce3e9!important;border-radius:9px!important;padding:8px 11px!important;min-height:36px;margin:0 0 11px!important;font-size:12px!important;font-weight:800!important;text-decoration:none!important;cursor:pointer}
 </style>
 </head>
 
@@ -651,6 +839,10 @@ changing:false,
 accountReturnScreen:'dash',
 historyType:'pemasukan',
 historyDate:'',
+historyFilterOpen:false,
+historyFilterApplied:false,
+historyFilterDraft:null,
+historyFilterActive:null,
 debtType:'saya',
 quickMenu:-1,
 quickEditing:-1,
@@ -669,6 +861,52 @@ lng:null
 
 const ROOT=document.getElementById('app');
 let A=ROOT;
+// Riwayat layar mengikuti perpindahan layar yang benar-benar dirender.
+const screenBackStack=[];
+let lastRenderedScreen=null;
+let handlingNativeBack=false;
+let nativeBackInstalled=false;
+function pushPopupBackEntry(){
+  try{history.pushState({__keuanganPopup:true},'',location.href);}catch(_){}
+}
+function installNativeBackNavigation(){
+  if(nativeBackInstalled)return;
+  nativeBackInstalled=true;
+  const restoreBackTrap=()=>{
+    // Pertahankan satu entri riwayat aplikasi agar tombol Kembali Android
+    // tetap ditangani aplikasi, bukan langsung keluar dari halaman.
+    try{history.pushState({__keuanganApp:true},'',location.href);}catch(_){}
+  };
+  try{history.replaceState({__keuanganApp:true},'',location.href);}catch(_){}
+  window.addEventListener('popstate',function(){
+    // Prioritaskan menutup popup/menu yang sedang terbuka.
+    if(S.quickMenu!==-1){S.quickMenu=-1;render();restoreBackTrap();return;}
+    if(S.historyFilterOpen){S.historyFilterOpen=false;render();restoreBackTrap();return;}
+    const openUnitMenu=document.querySelector('.unit-picker-menu.open');
+    if(openUnitMenu){
+      document.querySelectorAll('.unit-picker-menu.open').forEach(m=>m.classList.remove('open'));
+      restoreBackTrap();
+      return;
+    }
+    if(screenBackStack.length){
+      S.screen=screenBackStack.pop();
+      handlingNativeBack=true;
+      render();
+      restoreBackTrap();
+      return;
+    }
+    if(S.screen!=='dash' && S.user){
+      S.screen='dash';
+      handlingNativeBack=true;
+      render();
+      restoreBackTrap();
+      return;
+    }
+    // Pada Dashboard, tahan navigasi di aplikasi agar tidak menutup halaman
+    // secara tidak sengaja ketika masih ada konteks aplikasi.
+    restoreBackTrap();
+  });
+}
 
 const e=x=>String(x??'').replace(/[&<>\"']/g,m=>({
 '&':'&amp;',
@@ -1118,19 +1356,56 @@ async function init(){
    RENDER
    ========================================================= */
 
+function navigateBack(){
+  // Tutup menu/pop-up lebih dahulu sebelum berpindah layar.
+  if(S.quickMenu!==-1){S.quickMenu=-1;render();return;}
+  if(S.historyFilterOpen){S.historyFilterOpen=false;render();return;}
+  const openUnitMenu=document.querySelector('.unit-picker-menu.open');
+  if(openUnitMenu){document.querySelectorAll('.unit-picker-menu.open').forEach(m=>m.classList.remove('open'));return;}
+  if(screenBackStack.length){
+    S.screen=screenBackStack.pop();
+    handlingNativeBack=true;
+    render();
+    return;
+  }
+  if(S.screen!=='dash' && S.user){S.screen='dash';handlingNativeBack=true;render();return;}
+  if(S.screen!=='start' && !S.user){S.screen='start';handlingNativeBack=true;render();}
+}
+
 function render(){
+
+  const renderedScreen=S.screen;
+  if(lastRenderedScreen===null){
+    lastRenderedScreen=renderedScreen;
+    installNativeBackNavigation();
+  }else if(renderedScreen!==lastRenderedScreen){
+    if(!handlingNativeBack){
+      screenBackStack.push(lastRenderedScreen);
+      try{history.pushState({__keuanganScreen:renderedScreen},'',location.href);}catch(_){}
+    }
+    lastRenderedScreen=renderedScreen;
+    handlingNativeBack=false;
+  }
 
   A=ROOT;
 
   /* Pada halaman keuangan, informasi usaha dan menu utama tetap terlihat.
      Yang berubah hanya area konten di bawah empat tombol. */
   const keepMainMenu=[
-    'dash','in','out','hdebt','hall','hin','hout','hdetail','hmenu','profit'
+    'dash','in','out','hdebt','hall','hin','hout','hdetail','hmenu'
   ];
 
   if(keepMainMenu.includes(S.screen)){
     mainShell();
     A=document.getElementById('mainContent');
+  }
+
+  const accountCard=document.querySelector('.simple-dashboard>.simple-account');
+  const mainContent=document.querySelector('.simple-dashboard>#mainContent');
+  if(accountCard && mainContent){
+    // Biodata berada di alur halaman, sehingga tidak menutupi konten saat digulir.
+    mainContent.style.paddingTop='0px';
+    accountCard.style.position='relative';
   }
 
   if(S.screen==='start')
@@ -1172,14 +1447,14 @@ function render(){
   else if(S.screen==='hdebt')
     addDebtScreen();
 
-  else if(S.screen==='profit')
-    profitPage();
-
   else if(S.screen==='accounts')
     accounts();
 
   else if(S.screen==='edit')
     edit();
+
+  else if(S.screen==='financeProfile')
+    financeProfile();
 
   else
     A.innerHTML=
@@ -1232,7 +1507,7 @@ function cats(){
 
   A.innerHTML=
   '<main class="page">'+
-  '<button class="back" onclick="backFromCategories()">← Kembali</button>'+
+  (S.adding ? '<button class="back account-back" onclick="backFromCategories()"><span aria-hidden="true">←</span><span>Kembali</span></button>' : '<button class="back" onclick="backFromCategories()">← Kembali</button>')+
   '<div class="card">'+
   '<h2>JENIS PENGHASILAN</h2>'+
   '<p class="muted">Pilih salah satu dari 23 kategori usaha.</p>'+
@@ -1251,16 +1526,21 @@ function cats(){
 
 function backFromCategories(){
 
+  let target;
   if(S.adding){
-    S.screen=S.accountReturnScreen||'dash';
+    target=S.accountReturnScreen||'dash';
     S.adding=false;
   }else if(S.changing){
-    S.screen='edit';
+    target='edit';
     S.changing=false;
   }else{
-    S.screen='start';
+    target='start';
   }
-
+  S.screen=target;
+  if(screenBackStack.length && screenBackStack[screenBackStack.length-1]===target){
+    screenBackStack.pop();
+  }
+  handlingNativeBack=true;
   render();
 }
 
@@ -1285,7 +1565,7 @@ function biz(){
 
   A.innerHTML=
   '<main class="page">'+
-  '<button class="back" onclick="S.screen=\'cat\';render()">← Kembali</button>'+
+  (S.adding ? '<button class="back account-back" onclick="navigateBack()"><span aria-hidden="true">←</span><span>Kembali</span></button>' : '<button class="back" onclick="S.screen=\'cat\';render()">← Kembali</button>')+
   '<div class="card">'+
   '<h2>'+e(c[0])+'</h2>'+
   '<p class="muted">Pilih jenis usaha.</p>'+
@@ -1328,10 +1608,9 @@ function reg(){
   A.innerHTML=`
   <main class="page">
 
-  <button class="back"
-    onclick="S.screen='biz';render()">
-    ← Kembali
-  </button>
+  ${S.adding
+    ? '<button type="button" class="back account-back" onclick="navigateBack()"><span aria-hidden="true">←</span><span>Kembali</span></button>'
+    : '<button class="back" onclick="S.screen=\'biz\';render()">← Kembali</button>'}
 
   <div class="card">
 
@@ -1517,45 +1796,130 @@ async function finish(){
 
 
 /* =========================================================
+   PROFIL KEUANGAN DAN GRAFIK TRANSAKSI ASLI
+   ========================================================= */
+const profileHidden={income:false,expense:false,net:false};
+let profileChartPeriod='weekly';
+let profileSelectedMonth=new Date().getMonth()+1;
+let profileSelectedWeek=Math.min(4,Math.ceil(new Date().getDate()/7));
+let profileSelectedDate=new Date().getDate();
+let profileMonthInputOpen=false;
+let profileSwipeStartX=null;
+function commitProfileMonth(value){
+  const n=Number(value);
+  if(Number.isFinite(n)&&n>=1&&n<=12) profileSelectedMonth=Math.floor(n);
+  profileSelectedWeek=1;
+  profileSelectedDate=1;
+  profileMonthInputOpen=false;
+  financeProfile();
+}
+function profileSwipeStart(event){
+  if(event.touches&&event.touches.length) profileSwipeStartX=event.touches[0].clientX;
+}
+function profileSwipeEnd(event){
+  if(profileSwipeStartX===null||!event.changedTouches||!event.changedTouches.length) return;
+  const dx=event.changedTouches[0].clientX-profileSwipeStartX;
+  profileSwipeStartX=null;
+  if(Math.abs(dx)<40) return;
+  if(dx<0&&profileSelectedWeek<4) profileSelectedWeek++;
+  else if(dx>0&&profileSelectedWeek>1) profileSelectedWeek--;
+  financeProfile();
+}
+function openFinanceProfile(){
+  S.screen='financeProfile';
+  render();
+}
+function toggleProfileMetric(key){
+  profileHidden[key]=!profileHidden[key];
+  financeProfile();
+}
+function chooseProfileDate(day){
+  const daysInMonth=new Date(new Date().getFullYear(),profileSelectedMonth,0).getDate();
+  const n=Number(day);
+  if(Number.isInteger(n)&&n>=1&&n<=daysInMonth) profileSelectedDate=n;
+  financeProfile();
+}
+function profilePeriods(){
+  const transactions=(Array.isArray(S.tx)?S.tx:[]).filter(t=>t && (t.jenis==='pemasukan'||t.jenis==='pengeluaran'));
+  const year=new Date().getFullYear();
+  const monthIndex=profileSelectedMonth-1;
+  const monthDays=new Date(year,profileSelectedMonth,0).getDate();
+  const days=[];
+  for(let day=1;day<=monthDays;day++){
+    const d=new Date(year,monthIndex,day);
+    const key=dateKey(d);
+    const tx=transactions.filter(t=>dateKey(t.created_at)===key);
+    days.push({key,label:String(day),day,income:tx.filter(t=>t.jenis==='pemasukan').reduce((n,t)=>n+Number(t.nominal||0),0),expense:tx.filter(t=>t.jenis==='pengeluaran').reduce((n,t)=>n+Number(t.nominal||0),0),count:tx.length});
+  }
+  return days;
+}
+function profileChartSvg(data){
+  /* Lebar grafik bertambah sesuai jumlah hari; grafik dan satu-satunya baris tanggal digulir bersama. */
+  const W=Math.max(340,38+8+Math.max(0,data.length-1)*42),H=174,left=38,right=8,top=12,bottom=28,plotW=W-left-right,plotH=H-top-bottom;
+  const max=Math.max(1,...data.flatMap(d=>[d.income,d.expense]));
+  const x=i=>left+(data.length<=1?plotW/2:i*plotW/(data.length-1));
+  const y=v=>top+plotH-(v/max)*plotH;
+  const line=key=>data.map((d,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(d[key]).toFixed(1)).join(' ');
+  const grid=[0,.5,1].map(f=>{const yy=top+plotH-f*plotH;const val=max*f;return `<line x1="${left}" y1="${yy}" x2="${W-right}" y2="${yy}" stroke="#e7e9ef" stroke-width="1"/><text x="${left-6}" y="${yy+3}" text-anchor="end" font-size="8" fill="#7d8493">${val>=1000000?(val/1000000).toFixed(1)+'jt':val>=1000?Math.round(val/1000)+'rb':Math.round(val)}</text>`}).join('');
+  const labels=data.map((d,i)=>`<text x="${x(i)}" y="${H-9}" text-anchor="middle" font-size="9" font-weight="${d.day===profileSelectedDate?'800':'500'}" fill="${d.day===profileSelectedDate?'#392643':'#697386'}" style="cursor:pointer" onclick="chooseProfileDate(${d.day})" aria-label="Pilih tanggal ${d.day}">${e(d.label)}</text>`).join('');
+  const dots=key=>data.map((d,i)=>`<circle cx="${x(i)}" cy="${y(d[key])}" r="2.6" fill="${key==='income'?'#20866d':'#e17b53'}"/>`).join('');
+  return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Grafik garis pemasukan dan pengeluaran sepanjang bulan" style="display:block;width:${W}px;height:${H}px;max-width:none">${grid}<path d="${line('income')}" fill="none" stroke="#20866d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>${dots('income')}<path d="${line('expense')}" fill="none" stroke="#e17b53" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>${dots('expense')}${labels}</svg>`;
+}
+function profileEyeIcon(hidden){
+  return hidden
+    ? '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 10.6a2 2 0 0 0 2.8 2.8"/><path d="M9.9 5.2A11 11 0 0 1 12 5c5 0 8.5 4.5 9.5 7-.4 1-1.2 2.1-2.3 3.1"/><path d="M6.2 6.2C4.1 7.5 2.9 9.4 2.5 12c.6 1.5 2.3 4 5.4 5.5A10.6 10.6 0 0 0 12 18c1 0 2-.2 2.9-.5"/></svg>'
+    : '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>';
+}
+function financeProfile(){
+  const tx=Array.isArray(S.tx)?S.tx:[];
+  const totalIncome=tx.filter(t=>t.jenis==='pemasukan').reduce((n,t)=>n+Number(t.nominal||0),0);
+  const totalExpense=tx.filter(t=>t.jenis==='pengeluaran').reduce((n,t)=>n+Number(t.nominal||0),0);
+  const net=totalIncome-totalExpense;
+  const data=profilePeriods();
+  const hasData=data.some(d=>d.count>0);
+  const monthName=new Date(new Date().getFullYear(),profileSelectedMonth-1,1).toLocaleDateString('id-ID',{month:'long'});
+  const metric=(key,label,value,color)=>`<section class="profile-metric"><div class="profile-metric-top"><span>${label}</span><button class="profile-eye" type="button" aria-label="${profileHidden[key]?'Tampilkan':'Sembunyikan'} ${label}" onclick="toggleProfileMetric('${key}')">${profileEyeIcon(profileHidden[key])}</button></div><strong style="color:${color}">${profileHidden[key]?'Rp ••••••':rup(value)}</strong></section>`;
+  const monthControl=profileMonthInputOpen
+    ? `<input class="profile-month-input" type="number" min="1" max="12" inputmode="numeric" aria-label="Nomor bulan 1 sampai 12" value="${profileSelectedMonth}" onkeydown="if(event.key==='Enter'){event.preventDefault();commitProfileMonth(this.value)}" onblur="commitProfileMonth(this.value)" autofocus>`
+    : `<button type="button" class="profile-month-button" onclick="profileMonthInputOpen=true;financeProfile()">Bulan ${profileSelectedMonth}</button>`;
+  A.innerHTML=`<main class="page finance-profile-page"><button class="back account-back profile-back" onclick="navigateBack()">← Kembali</button><section class="profile-hero"><div class="profile-kicker">PROFIL KEUANGAN USAHA</div><h2>${e(S.p?.nama_usaha||'Usaha Saya')}</h2><div class="profile-owner">${e(S.p?.nama_kurir||'')}</div><div class="profile-info"><span>Jenis usaha</span><strong>${e([S.p?.jenis_penghasilan,S.p?.jenis_usaha].filter(Boolean).join(' — ')||'-')}</strong><span>WhatsApp</span><strong>${e(S.p?.nomor_whatsapp||'-')}</strong><span>Saldo saat ini</span><strong>${rup(bal())}</strong></div></section><section class="profile-section"><h3>Ringkasan Keuangan</h3><div class="profile-metrics">${metric('income','Total Pemasukan',totalIncome,'#20866d')}${metric('expense','Total Pengeluaran',totalExpense,'#e17b53')}${metric('net','Sisa Bersih',net,'#6550a4')}</div><p class="profile-note">Ringkasan dihitung dari seluruh transaksi pemasukan dan pengeluaran yang tersimpan.</p></section><section class="profile-section profile-chart-card"><div class="profile-chart-heading"><div><h3>Grafik Keuangan</h3><p>${e(monthName)} ${new Date().getFullYear()} · Usap grafik ke kiri atau kanan untuk melihat tanggal lain</p></div><div class="profile-period">${monthControl}</div></div><div class="profile-legend"><span><i class="legend-income"></i>Pemasukan</span><span><i class="legend-expense"></i>Pengeluaran</span></div><div class="profile-swipe-area" aria-label="Grafik yang dapat digulir horizontal"><div class="profile-chart-inner">${profileChartSvg(data)}</div></div>${hasData?'':'<p class="profile-note">Belum ada transaksi pemasukan atau pengeluaran pada bulan ini.</p>'}</section><div class="profile-footer">Keuangan Kurir · Ringkasan berdasarkan catatan asli</div></main>`;
+}
+
+/* =========================================================
    DASHBOARD
    ========================================================= */
 
 function mainShell(){
   ROOT.innerHTML=`
     <main class="page simple-dashboard">
-      <section class="card simple-account">
+      <section class="card simple-account" role="button" tabindex="0" aria-label="Buka profil keuangan" onclick="openFinanceProfile()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openFinanceProfile()}">
         <div class="muted"><strong>Nama Pemilik Usaha:</strong> ${e(S.p.nama_kurir)}</div>
         <b class="business-name">${e(S.p.nama_usaha||'')}</b>
         <div class="muted"><strong>Jenis Usaha:</strong> ${e([S.p.jenis_penghasilan,S.p.jenis_usaha].filter(Boolean).join(' — '))}</div>
         <div class="muted"><strong>WA:</strong> ${e(S.p.nomor_whatsapp||'')}</div>
+        <div class="account-balance"><span>Saldo:</span><strong>${rup(bal())}</strong></div>
       </section>
 
       <div id="mainContent"></div>
 
       <nav class="main-nav" aria-label="Menu utama">
-        <button class="nav-tile nav-income" onclick="S.screen='in';render()"><span class="nav-icon">＋</span><span>Pemasukan</span></button>
-        <button class="nav-tile nav-expense" onclick="S.screen='out';render()"><span class="nav-icon">−</span><span>Pengeluaran</span></button>
-        <button class="nav-tile nav-debt" onclick="S.screen='hdebt';render()"><span class="nav-icon">Rp</span><span>Hutang</span></button>
-        <button class="nav-tile nav-history" onclick="S.screen='hall';render()"><span class="nav-icon">▤</span><span>Riwayat</span></button>
+        <button class="nav-tile nav-income ${S.screen==='in'?'active':''}" aria-current="${S.screen==='in'?'page':'false'}" onclick="S.screen='in';render()"><span class="nav-icon">＋</span><span>Pemasukan</span></button>
+        <button class="nav-tile nav-expense ${S.screen==='out'?'active':''}" aria-current="${S.screen==='out'?'page':'false'}" onclick="S.screen='out';render()"><span class="nav-icon">−</span><span>Pengeluaran</span></button>
+        <button class="nav-tile nav-debt ${['hdebt','debt','hdebtDetail'].includes(S.screen)?'active':''}" aria-current="${['hdebt','debt','hdebtDetail'].includes(S.screen)?'page':'false'}" onclick="S.screen='hdebt';render()"><span class="nav-icon">Rp</span><span>Hutang</span></button>
       </nav>
     </main>`;
 }
 
 function dash(){
   A.innerHTML=`
-    <section class="balance simple-balance">
-      <small>SALDO SAAT INI</small>
-      <div>${rup(bal())}</div>
-    </section>
-
     <section class="card simple-tools">
       <h3>Pengaturan akun</h3>
       <div class="simple-tool-row">
         <button class="btn light" onclick="S.screen='edit';render()">Edit akun</button>
         <button class="btn light" onclick="S.screen='accounts';render()">Daftar akun</button>
         <button class="btn light" onclick="addBusiness()">Tambah akun</button>
+        <button type="button" class="btn dashboard-history" aria-current="${['hall','hin','hout','hdetail','hmenu'].includes(S.screen)?'page':'false'}" onclick="S.screen='hall';render()"><span aria-hidden="true">▤</span> Riwayat</button>
       </div>
-      <button class="btn" style="width:100%;margin-top:9px" onclick="openProfit()">🧮 HITUNG KEUNTUNGAN</button>
     </section>`;
 }
 
@@ -1564,268 +1928,6 @@ function dash(){
    PEMASUKAN
    ========================================================= */
 
-
-/* =========================================================
-   HITUNG MODAL DAN KEUNTUNGAN PER PRODUK
-   ========================================================= */
-function ensureProfit(){
-  if(!S.profit || typeof S.profit!=='object') S.profit={};
-  if(!Array.isArray(S.profit.materials)) S.profit.materials=[];
-  if(!Array.isArray(S.profit.goods)) S.profit.goods=[];
-  if(!S.profit.formType) S.profit.formType='material';
-  if(typeof S.profit.result!=='boolean') S.profit.result=false;
-  if(S.profit.salePrice===undefined) S.profit.salePrice='';
-}
-function openProfit(){
-  ensureProfit();
-  S.profit.result=false;
-  S.profit.formType='material';
-  S.screen='profit';
-  localSave();
-  render();
-}
-const PROFIT_UNITS={
-  gram:{label:'Gram (g)',group:'weight',factor:1},
-  kg:{label:'Kilogram (kg)',group:'weight',factor:1000},
-  mg:{label:'Miligram (mg)',group:'weight',factor:0.001},
-  ml:{label:'Mililiter (ml)',group:'volume',factor:1},
-  liter:{label:'Liter (L)',group:'volume',factor:1000},
-  pcs:{label:'Pcs / buah',group:'unit',factor:1},
-  cup:{label:'Cup / gelas',group:'unit',factor:1},
-  bungkus:{label:'Bungkus',group:'unit',factor:1},
-  botol:{label:'Botol',group:'unit',factor:1},
-  sachet:{label:'Sachet',group:'unit',factor:1},
-  lembar:{label:'Lembar',group:'unit',factor:1},
-  meter:{label:'Meter (m)',group:'length',factor:1},
-  cm:{label:'Sentimeter (cm)',group:'length',factor:0.01}
-};
-function qtyNumber(value){
-  if(typeof value==='number') return Number.isFinite(value)?value:0;
-  const match=String(value||'').trim().match(/[0-9][0-9.,]*/);
-  if(!match) return 0;
-  let raw=match[0];
-  if(raw.includes('.') && raw.includes(',')){raw=raw.replace(/\./g,'').replace(',','.');}
-  else if(raw.includes('.')){raw=raw.replace(/\./g,'');}
-  else if(raw.includes(',')){raw=raw.replace(',','.');}
-  const n=Number(raw);
-  return Number.isFinite(n)?n:0;
-}
-function itemQuantity(item,which){
-  const raw=which==='purchase'?item.purchaseQty:item.usage;
-  const unit=which==='purchase'?(item.purchaseUnit||'gram'):(item.usageUnit||'gram');
-  const n=qtyNumber(raw);
-  const from=PROFIT_UNITS[unit];
-  if(!from) return n;
-  // Konversi otomatis hanya untuk satuan yang sejenis.
-  const otherUnit=which==='purchase'?(item.usageUnit||'gram'):(item.purchaseUnit||'gram');
-  const other=PROFIT_UNITS[otherUnit];
-  if(!other||from.group!==other.group) return n;
-  return n*from.factor;
-}
-function profitCost(item){
-  // Bahan dan barang dihitung berdasarkan jumlah pembelian serta pemakaian per penjualan.
-  const purchased=itemQuantity(item,'purchase');
-  const used=itemQuantity(item,'usage');
-  const pu=PROFIT_UNITS[item.purchaseUnit||'gram'];
-  const uu=PROFIT_UNITS[item.usageUnit||'gram'];
-  if(!purchased||!used||!pu||!uu||pu.group!==uu.group) return 0;
-  return Number(item.totalPrice||0)*used/purchased;
-}
-function profitUnitOptions(selected){
-  return Object.entries(PROFIT_UNITS).map(([key,u])=>`<option value="${key}" ${key===selected?'selected':''}>${u.label}</option>`).join('');
-}
-function profitUnitPicker(id,selected='gram'){
-  const unit=PROFIT_UNITS[selected]||PROFIT_UNITS.gram;
-  return `<div class="unit-picker">
-    <input type="hidden" id="${id}" value="${selected}">
-    <button type="button" class="unit-picker-btn" onclick="toggleProfitUnitMenu('${id}')"><span id="${id}Label">${unit.label}</span><span>▾</span></button>
-    <div class="unit-picker-menu" id="${id}Menu">${Object.entries(PROFIT_UNITS).map(([key,u])=>`<button type="button" class="unit-picker-option" onclick="chooseProfitUnit('${id}','${key}')">${u.label}</button>`).join('')}</div>
-  </div>`;
-}
-function toggleProfitUnitMenu(id){
-  const menu=document.getElementById(id+'Menu');
-  if(!menu)return;
-  document.querySelectorAll('.unit-picker-menu.open').forEach(x=>{if(x!==menu)x.classList.remove('open')});
-  menu.classList.toggle('open');
-}
-function chooseProfitUnit(id,key){
-  const input=document.getElementById(id);
-  const label=document.getElementById(id+'Label');
-  const menu=document.getElementById(id+'Menu');
-  if(input&&PROFIT_UNITS[key])input.value=key;
-  if(label&&PROFIT_UNITS[key])label.textContent=PROFIT_UNITS[key].label;
-  if(menu)menu.classList.remove('open');
-}
-function profitAll(){
-  ensureProfit();
-  return [...S.profit.materials,...S.profit.goods];
-}
-function profitSum(){
-  return profitAll().reduce((sum,item)=>sum+profitCost(item),0);
-}
-function setProfitType(type){
-  ensureProfit();
-  S.profit.formType=type==='goods'?'goods':'material';
-  localSave();
-  render();
-}
-function saveProfitItem(){
-  ensureProfit();
-  const name=document.getElementById('pfName')?.value.trim()||'';
-  const isGoods=S.profit.formType==='goods';
-  const purchaseQty=document.getElementById('pfPurchaseQty')?.value.trim()||'';
-  const purchaseUnit=document.getElementById('pfPurchaseUnit')?.value||'gram';
-  const totalPrice=Number(document.getElementById('pfTotalPrice')?.value||0);
-  const usage=document.getElementById('pfUsage')?.value.trim()||'';
-  const usageUnit=document.getElementById('pfUsageUnit')?.value||'gram';
-  if(!name||totalPrice<=0||(!isGoods&&(!purchaseQty||!usage))||(isGoods&&(!purchaseQty||!usage))){
-    const msg=document.getElementById('pfMessage');
-    if(msg) msg.textContent=isGoods?'Lengkapi nama barang, jumlah barang yang dibeli, total harga pembelian, dan jumlah yang dipakai untuk satu penjualan.':'Lengkapi semua kolom dan masukkan harga pembelian lebih dari Rp0.';
-    return;
-  }
-  if(qtyNumber(purchaseQty)<=0||qtyNumber(usage)<=0){
-    const msg=document.getElementById('pfMessage');
-    if(msg) msg.textContent='Jumlah pembelian dan pemakaian harus memiliki angka lebih dari 0.';
-    return;
-  }
-  const item=isGoods?{id:(crypto.randomUUID?crypto.randomUUID():String(Date.now()+Math.random())),type:'goods',name,purchaseQty,purchaseUnit:'pcs',totalPrice,usage,usageUnit:'pcs'}:{id:(crypto.randomUUID?crypto.randomUUID():String(Date.now()+Math.random())),type:'material',name,purchaseQty,purchaseUnit,totalPrice,usage,usageUnit};
-  const key=isGoods?'goods':'materials';
-  S.profit[key].push(item);
-  S.profit.result=false;
-  localSave();
-  render();
-}
-function deleteProfitItem(type,id){
-  ensureProfit();
-  const key=type==='goods'?'goods':'materials';
-  S.profit[key]=S.profit[key].filter(x=>String(x.id)!==String(id));
-  S.profit.result=false;
-  localSave();
-  render();
-}
-function calculateProfit(){
-  ensureProfit();
-  if(!profitAll().length){
-    const m=document.getElementById('pfMessage');
-    if(m)m.textContent='Tambahkan bahan atau barang terlebih dahulu sebelum menghitung.';
-    return;
-  }
-  S.profit.result=true;
-  localSave();
-  render();
-}
-function profitPriceChanged(value){
-  ensureProfit();
-  S.profit.salePrice=value;
-  localSave();
-  render();
-}
-function chooseRecommendedPrice(value){
-  ensureProfit();
-  S.profit.salePrice=String(value);
-  localSave();
-  render();
-}
-function profitPage(){
-  ensureProfit();
-  const items=profitAll();
-  const totalPurchase=items.reduce((sum,x)=>sum+Number(x.totalPrice||0),0);
-  const cost=profitSum();
-  const price=Number(S.profit.salePrice||0);
-  const profit=price-cost;
-  const recommendations=[
-    {label:'Harga Ekonomis',value:Math.ceil((cost*1.5)/1000)*1000},
-    {label:'Harga Disarankan',value:Math.ceil((cost*2)/1000)*1000},
-    {label:'Harga Premium',value:Math.ceil((cost*2.5)/1000)*1000}
-  ];
-  const formType=S.profit.formType==='goods'?'goods':'material';
-  const listHtml=(arr,type)=>arr.length?arr.map(item=>`
-    <div class="quick-item">
-      <div class="quick-info">
-        <div class="itemname">${e(item.name)}</div>
-        <div class="quick-price">${type==='goods'?'Dibeli '+e(item.purchaseQty)+' barang · Dipakai per penjualan '+e(item.usage)+' barang · Total pembelian '+rup(item.totalPrice):'Dibeli '+e(item.purchaseQty)+' '+e(PROFIT_UNITS[item.purchaseUnit||'gram']?.label||item.purchaseUnit||'')+' · Dipakai per penjualan '+e(item.usage)+' '+e(PROFIT_UNITS[item.usageUnit||'gram']?.label||item.usageUnit||'')+' · Total pembelian '+rup(item.totalPrice)}</div>
-        <div class="quick-price"><b>Modal per produk: ${rup(profitCost(item))}</b></div>
-      </div>
-      <button class="btn danger small" onclick="deleteProfitItem('${type}','${e(item.id)}')">HAPUS</button>
-    </div>`).join(''):'<div class="empty">Belum ada '+(type==='goods'?'barang':'bahan')+' yang ditambahkan.</div>';
-  A.innerHTML=`
-    <button class="back" onclick="S.screen='dash';render()">← Kembali ke Dashboard</button>
-    <section class="card" style="padding:0;overflow:hidden">
-      <div style="background:#173f68;color:white;padding:14px 15px">
-        <h2 style="color:white!important;margin:0 0 4px!important">Modal &amp; Keuntungan</h2>
-        <div style="font-size:12px;opacity:.9">Catat bahan dan barang untuk menghitung modal setiap satu produk.</div>
-      </div>
-      <div style="padding:12px">
-        <div class="grid">
-          <button class="btn" onclick="setProfitType('material')">⊕ Tambah Bahan</button>
-          <button class="btn" onclick="setProfitType('goods')">▧ Tambah Barang</button>
-        </div>
-        <div class="card compact-form" style="margin-top:9px">
-          <h3>Formulir tambah ${formType==='goods'?'barang':'bahan'}</h3>
-          <div id="pfMessage" class="muted" style="color:#b42332"></div>
-          <label>Nama ${formType==='goods'?'barang':'bahan'}</label>
-          <input id="pfName" placeholder="Contoh: ${formType==='goods'?'Cup  cup':'Gula pasir'}">
-          ${formType==='goods'?`
-            <label>Jumlah dibeli</label>
-            <input id="pfPurchaseQty" type="number" min="0.001" step="any" placeholder="Contoh: 50 barang">
-            <label>Total harga beli (Rp)</label>
-            <input id="pfTotalPrice" type="number" min="0" placeholder="Contoh: 25000 (total pembelian)">
-            <label>Dipakai per penjualan</label>
-            <input id="pfUsage" type="number" min="0.001" step="any" placeholder="Contoh: 1 barang">
-            <div class="muted">Isi jumlah dibeli, total harga, dan jumlah yang dipakai per penjualan.</div>
-          `:`
-            <label>Jumlah dibeli</label>
-            <div class="row" style="align-items:center">
-              <input id="pfPurchaseQty" type="number" min="0.001" step="any" placeholder="Contoh: 1000" style="flex:1.2">
-              ${profitUnitPicker('pfPurchaseUnit','gram')}
-            </div>
-            <label>Total harga beli (Rp)</label>
-            <input id="pfTotalPrice" type="number" min="0" placeholder="Contoh: 18000 (total harga pembelian)">
-            <label>Dipakai per penjualan</label>
-            <div class="row" style="align-items:center">
-              <input id="pfUsage" type="number" min="0.001" step="any" placeholder="Contoh: 10" style="flex:1.2">
-              ${profitUnitPicker('pfUsageUnit','gram')}
-            </div>
-            <div class="muted">Isi jumlah beli, total harga, dan jumlah pakai per penjualan. Pilih satuan di samping jumlah.</div>
-          `}
-          <button class="btn success" onclick="saveProfitItem()">SIMPAN ${formType==='goods'?'BARANG':'BAHAN'}</button>
-        </div>
-        <h3>Daftar Bahan</h3>
-        <div class="quick-list">${listHtml(S.profit.materials,'material')}</div>
-        <h3 style="margin-top:13px">Daftar Barang</h3>
-        <div class="quick-list">${listHtml(S.profit.goods,'goods')}</div>
-        <button class="btn" style="margin-top:12px" onclick="calculateProfit()">HITUNG SEMUANYA</button>
-      </div>
-    </section>
-    ${S.profit.result?`
-    <section class="profit-results">
-      <div class="profit-results-head">
-        <div class="profit-head-icon">✓</div>
-        <div><div class="profit-eyebrow">RINGKASAN USAHA</div><h2>Hasil Perhitungan</h2><div class="profit-subtitle">Ringkasan modal dan perkiraan keuntungan per produk</div></div>
-      </div>
-      <div class="profit-purchase-total"><div><span class="profit-label">Total harga semua pembelian</span><small>Jumlah uang untuk membeli seluruh bahan dan barang</small></div><strong>${rup(totalPurchase)}</strong></div>
-      <div class="profit-stats">
-        <div class="profit-stat profit-cost-stat"><span class="profit-stat-icon">🧾</span><span class="profit-label">Modal per penjualan</span><strong>${rup(cost)}</strong><small>Biaya untuk membuat 1 produk</small></div>
-        <div class="profit-stat profit-gain-stat"><span class="profit-stat-icon">↗</span><span class="profit-label">Keuntungan per penjualan</span><strong>${S.profit.salePrice!==''?rup(profit):'—'}</strong><small>${S.profit.salePrice!==''?(profit>=0?'Sisa setelah modal dikurangi':'Harga jual masih di bawah modal'):'Isi harga jual di bawah'}</small></div>
-      </div>
-      <div class="profit-section-title"><span>📦</span><div><h3>Rincian kebutuhan</h3><small>Modal setiap bahan/barang yang dipakai untuk 1 produk</small></div></div>
-      <div class="profit-needs-list">
-        ${items.length?items.map(item=>`<div class="profit-need-row"><div class="profit-need-mark">${item.type==='goods'?'B':'A'}</div><div class="profit-need-info"><strong>${e(item.name)}</strong><small>${item.type==='goods'?'Barang':'Bahan'} · Dipakai ${e(item.usage)} ${item.type==='goods'?'barang':e(PROFIT_UNITS[item.usageUnit||'gram']?.label||item.usageUnit||'')}</small></div><strong class="profit-need-price">${rup(profitCost(item))}</strong></div>`).join(''):'<div class="empty">Belum ada kebutuhan usaha.</div>'}
-      </div>
-      <div class="profit-price-panel">
-        <div class="profit-section-title"><span>🏷️</span><div><h3>Tentukan harga jual</h3><small>Masukkan harga yang dibayar pelanggan untuk 1 produk</small></div></div>
-        <label>Harga jual satu produk (Rp)</label>
-        <input class="profit-sale-input" type="number" min="0" value="${e(S.profit.salePrice)}" placeholder="Contoh: 10000" onchange="profitPriceChanged(this.value)">
-        <div class="profit-formula"><span>Harga jual</span><b>−</b><span>Modal per penjualan</span><b>=</b><strong>Keuntungan</strong></div>
-        ${S.profit.salePrice!==''?`<div class="profit-final ${profit>=0?'profit-positive':'profit-negative'}"><span>${profit>=0?'Perkiraan keuntungan':'Perkiraan kerugian'} per produk</span><strong>${rup(Math.abs(profit))}</strong></div>`:''}
-      </div>
-      <div class="profit-recommend-panel"><div class="profit-section-title"><span>💡</span><div><h3>Rekomendasi harga jual</h3><small>Pilih salah satu sebagai titik awal, lalu sesuaikan</small></div></div>
-        <div class="profit-recommend-grid">${recommendations.map((r,i)=>`<button type="button" class="profit-recommend ${S.profit.salePrice===String(r.value)?'selected':''}" onclick="chooseRecommendedPrice(${r.value})"><small>${r.label}</small><strong>${rup(r.value)}</strong><span>${i===0?'Margin ringan':i===1?'Pilihan tengah':'Margin lebih tinggi'}</span></button>`).join('')}</div>
-        <div class="profit-note">Harga rekomendasi hanya perkiraan berdasarkan modal, bukan harga pasar pasti.</div>
-      </div>
-    </section>`:''}
-  `;
-}
 
 function income(){
 
@@ -1849,11 +1951,7 @@ function income(){
 
   <main class="page">
 
-  <button
-    class="back"
-    onclick="S.screen='dash';render()">
-    ← Menu Utama
-  </button>
+  <button type="button" class="back account-back" onclick="navigateBack()"><span aria-hidden="true">←</span><span>Kembali</span></button>
 
 
   <div class="card compact-form">
@@ -2004,7 +2102,9 @@ async function addQuick(){
 
 
 function toggleQuickMenu(i){
+  const opening=S.quickMenu!==i;
   S.quickMenu=S.quickMenu===i?-1:i;
+  if(opening)pushPopupBackEntry();
   render();
 }
 
@@ -2053,9 +2153,7 @@ function expense(){
   A.innerHTML=
   '<main class="page">'+
 
-  '<button class="back" onclick="S.screen=\'dash\';render()">'+
-  '← Menu Utama'+
-  '</button>'+
+  '<button type="button" class="back account-back" onclick="navigateBack()"><span aria-hidden="true">←</span><span>Kembali</span></button>'+
 
   '<div class="card compact-form">'+
 
@@ -2131,6 +2229,7 @@ async function addTx(j,n,a){
 }
 
 
+
 /* =========================================================
    RIWAYAT
    ========================================================= */
@@ -2143,29 +2242,149 @@ function history(type){
     let total=v.reduce((n,t)=>n+Number(t.nominal),0);
     return `<button class="option" style="margin-bottom:5px;display:flex;justify-content:space-between;align-items:center" onclick="openHistoryDate('${type}','${k}')"><span>${dateLabel(v[0].created_at)}</span><b>${rup(total)} ›</b></button>`;
   }).join('');
-  A.innerHTML=`<main class="page"><button class="back" onclick="S.screen='${type==='pemasukan'?'in':'out'}';render()">← Kembali</button><div class="card"><h2>${type==='pemasukan'?'RIWAYAT PEMASUKAN':'RIWAYAT PENGELUARAN'}</h2>${rows||'<div class="empty">Belum ada riwayat.</div>'}</div></main>`;
+  A.innerHTML=`<main class="page"><button class="back" onclick="S.screen='${type==='pemasukan'?'in':'out'}';render()">← Kembali</button><div class="card"><h2>${type==='pemasukan'?'RIWAYAT PEMASUKAN':'RIWAYAT PENGELUARAN'}</h2>${rows||'<div class="empty">Belum ada riwayat.</div>'}<div class="history-current-balance"><span>Saldo Saat Ini</span><strong>${rup(bal())}</strong></div></div></main>`;
 }
 
 function historyAllDates(){
+  if(!Array.isArray(S.tx)) S.tx=[];
+  if(S.historyFilterApplied && S.historyFilterActive){
+    historyFilteredResults();
+    return;
+  }
   let groups={};
   S.tx.forEach(t=>{let k=dateKey(t.created_at);(groups[k]??=[]).push(t);});
   let rows=Object.entries(groups).sort((a,b)=>b[0].localeCompare(a[0])).map(([k,v])=>{
     let total=v.reduce((n,t)=>n+(t.jenis==='hutang'?0:(t.jenis==='pemasukan'?1:-1)*Number(t.nominal)),0);
     return `<button class="option" style="margin-bottom:5px;display:flex;justify-content:space-between;align-items:center" onclick="chooseHistoryDate('${k}')"><span>${dateLabel(v[0].created_at)}</span><b>${v.length} catatan ›</b></button>`;
   }).join('');
-  A.innerHTML=`<main class="page"><button class="back" onclick="S.screen='dash';render()">← Menu Utama</button><div class="card"><h2>RIWAYAT KESELURUHAN</h2><p class="muted">Pilih tanggal untuk melihat jenis riwayat.</p>${rows||'<div class="empty">Belum ada riwayat.</div>'}</div></main>`;
+  A.innerHTML=`<main class="page"><button class="back" onclick="S.screen='dash';render()">← Menu Utama</button><div class="card"><div class="history-heading"><h2>RIWAYAT KESELURUHAN</h2><div class="history-filter-wrap"><button class="history-gear" aria-label="Pengaturan filter" title="Pengaturan filter" onclick="toggleHistoryFilter()">⚙️</button><div id="historyFilterMenu" class="history-filter-menu" ${S.historyFilterOpen?'':'hidden'}>${historyFilterMenuHtml()}</div></div></div><p class="muted">Pilih tanggal untuk melihat seluruh transaksi.</p>${rows||'<div class="empty">Belum ada riwayat.</div>'}<div class="history-current-balance"><span>Saldo Saat Ini</span><strong>${rup(bal())}</strong></div></div></main>`;
 }
 
-function chooseHistoryDate(key){S.historyDate=key;S.screen='hmenu';render();}
+function blankHistoryFilter(){
+  return {enabled:{tanggal:false,bulan:false,tahun:false},tanggal:'',bulan:'',tahun:'',jenis:{pemasukan:false,pengeluaran:false,hutang:false}};
+}
+function ensureHistoryFilterDraft(){
+  if(!S.historyFilterDraft) S.historyFilterDraft=JSON.parse(JSON.stringify(S.historyFilterActive||blankHistoryFilter()));
+  if(!S.historyFilterDraft.enabled) S.historyFilterDraft.enabled={tanggal:false,bulan:false,tahun:false};
+  if(!S.historyFilterDraft.jenis) S.historyFilterDraft.jenis={pemasukan:false,pengeluaran:false,hutang:false};
+  return S.historyFilterDraft;
+}
+function toggleHistoryFilter(){
+  const opening=!S.historyFilterOpen;
+  if(opening) S.historyFilterDraft=JSON.parse(JSON.stringify(S.historyFilterActive||blankHistoryFilter()));
+  S.historyFilterOpen=!S.historyFilterOpen;
+  if(opening)pushPopupBackEntry();
+  render();
+}
+function historyFilterMenuHtml(){
+  const f=ensureHistoryFilterDraft();
+  const check=(key,label)=>`<label class="filter-check"><input type="checkbox" ${f.enabled[key]?'checked':''} onchange="historyFilterToggle('${key}',this.checked)"><span>${label}</span></label>`;
+  const typeCheck=(key,label)=>`<label class="filter-check"><input type="checkbox" ${f.jenis[key]?'checked':''} onchange="historyFilterType('${key}',this.checked)"><span>${label}</span></label>`;
+  const search=(key,label,placeholder)=>f.enabled[key]?`<div class="filter-search-block"><label for="historyFilter_${key}">${label}</label><input id="historyFilter_${key}" autocomplete="off" inputmode="${key==='tahun'?'numeric':'text'}" placeholder="${placeholder}" value="${escapeAttr(f[key]||'')}" oninput="historyFilterInput('${key}',this.value)"><div class="filter-suggestions" id="historySuggestions_${key}">${historyFilterSuggestionsHtml(key,f[key]||'')}</div></div>`:'';
+  return `<h3>Atur Filter Riwayat</h3><div class="filter-checks">${check('tanggal','Tanggal')}${check('bulan','Bulan')}${check('tahun','Tahun')}${typeCheck('pemasukan','Pemasukan')}${typeCheck('pengeluaran','Pengeluaran')}${typeCheck('hutang','Hutang')}</div>${search('tahun','Cari tahun','Contoh: 2026')}${search('bulan','Cari bulan','Ketik nama bulan')}${search('tanggal','Cari tanggal','Angka 1–31')}<div class="filter-actions"><button class="btn" onclick="applyHistoryFilter()">Terapkan</button><button class="btn secondary" onclick="resetHistoryFilter()">Reset</button><button class="btn light" onclick="cancelHistoryFilter()">Batal</button></div>`;
+}
+function escapeAttr(v){return String(v??'').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function historyFilterToggle(key,on){
+  const f=ensureHistoryFilterDraft(); f.enabled[key]=!!on;
+  if(!on) f[key]='';
+  render();
+  // Fokus kembali ke input yang baru diaktifkan agar papan ketik HP bisa langsung digunakan.
+  if(on) setTimeout(()=>document.getElementById('historyFilter_'+key)?.focus(),40);
+}
+function historyFilterType(key,on){ensureHistoryFilterDraft().jenis[key]=!!on;refreshHistorySuggestions();}
+function historyFilterInput(key,value){ensureHistoryFilterDraft()[key]=value;refreshHistorySuggestions(key);}
+function historyFilterCandidates(excludeKey){
+  const f=ensureHistoryFilterDraft();
+  let tx=(S.tx||[]).filter(t=>{
+    const d=new Date(t.created_at); if(Number.isNaN(d.getTime())) return false;
+    const selectedTypes=Object.keys(f.jenis).filter(k=>f.jenis[k]);
+    if(selectedTypes.length && !selectedTypes.includes(t.jenis)) return false;
+    if(excludeKey!=='tahun'&&f.enabled.tahun&&f.tahun&&String(d.getFullYear())!==String(f.tahun).trim()) return false;
+    if(excludeKey!=='bulan'&&f.enabled.bulan&&f.bulan){
+      const monthName=d.toLocaleDateString('id-ID',{month:'long'}).toLocaleLowerCase('id-ID');
+      const val=String(f.bulan).trim().toLocaleLowerCase('id-ID');
+      if(String(d.getMonth()+1)!==val && monthName!==val) return false;
+    }
+    if(excludeKey!=='tanggal'&&f.enabled.tanggal&&f.tanggal&&String(d.getDate())!==String(f.tanggal).trim()) return false;
+    return true;
+  });
+  return tx;
+}
+function historyFilterSuggestionsHtml(key,query){
+  const tx=historyFilterCandidates(key), q=String(query||'').trim().toLocaleLowerCase('id-ID');
+  let vals=[];
+  if(key==='tahun') vals=[...new Set(tx.map(t=>String(new Date(t.created_at).getFullYear())))].sort((a,b)=>Number(b)-Number(a));
+  if(key==='bulan'){
+    const months=new Map();tx.forEach(t=>{const d=new Date(t.created_at);const n=d.getMonth()+1;months.set(n,d.toLocaleDateString('id-ID',{month:'long'}));});
+    vals=[...months.entries()].sort((a,b)=>a[0]-b[0]).map(([n,name])=>({value:name,search:name.toLocaleLowerCase('id-ID')+' '+n}));
+  }
+  if(key==='tanggal') vals=[...new Set(tx.map(t=>String(new Date(t.created_at).getDate())))].sort((a,b)=>Number(a)-Number(b));
+  if(key==='bulan') vals=vals.filter(v=>!q||v.search.includes(q)||String(v.value).toLocaleLowerCase('id-ID').startsWith(q)).map(v=>v.value);
+  else vals=vals.filter(v=>!q||String(v).startsWith(q));
+  if(!vals.length) return '<span class="muted">Tidak ada saran yang cocok.</span>';
+  return vals.slice(0,30).map(v=>`<button type="button" class="filter-suggestion" onclick="chooseHistoryFilterSuggestion('${key}','${escapeAttr(v)}')">${escapeHtml(v)}</button>`).join('');
+}
+function escapeHtml(v){return String(v??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');}
+function chooseHistoryFilterSuggestion(key,value){
+  const f=ensureHistoryFilterDraft(); f[key]=value;
+  const input=document.getElementById('historyFilter_'+key); if(input) input.value=value;
+  refreshHistorySuggestions();
+}
+function refreshHistorySuggestions(onlyKey){
+  ['tahun','bulan','tanggal'].forEach(key=>{if(onlyKey&&key!==onlyKey)return;const el=document.getElementById('historySuggestions_'+key);if(el)el.innerHTML=historyFilterSuggestionsHtml(key,ensureHistoryFilterDraft()[key]||'');});
+}
+function applyHistoryFilter(){
+  S.historyFilterActive=JSON.parse(JSON.stringify(ensureHistoryFilterDraft()));
+  S.historyFilterApplied=true; S.historyFilterOpen=false; S.screen='hall'; render();
+}
+function resetHistoryFilter(){S.historyFilterDraft=blankHistoryFilter();S.historyFilterActive=null;S.historyFilterApplied=false;S.historyFilterOpen=true;render();}
+function cancelHistoryFilter(){S.historyFilterOpen=false;S.historyFilterDraft=null;render();}
+function historyFilteredResults(){
+  const f=S.historyFilterActive||blankHistoryFilter();
+  const tx=(S.tx||[]).filter(t=>{
+    const d=new Date(t.created_at); if(Number.isNaN(d.getTime()))return false;
+    if(f.enabled.tahun&&f.tahun&&String(d.getFullYear())!==String(f.tahun).trim())return false;
+    if(f.enabled.bulan&&f.bulan){const monthName=d.toLocaleDateString('id-ID',{month:'long'}).toLocaleLowerCase('id-ID');const val=String(f.bulan).trim().toLocaleLowerCase('id-ID');if(String(d.getMonth()+1)!==val&&monthName!==val)return false;}
+    if(f.enabled.tanggal&&f.tanggal&&String(d.getDate())!==String(f.tanggal).trim())return false;
+    const selectedTypes=Object.keys(f.jenis||{}).filter(k=>f.jenis[k]);
+    if(selectedTypes.length&&!selectedTypes.includes(t.jenis))return false;
+    return true;
+  }).sort((a,b)=>new Date(b.created_at)-new Date(a.created_at));
+  const describe=[];
+  if(f.enabled.tahun&&f.tahun)describe.push('Tahun '+escapeHtml(f.tahun));
+  if(f.enabled.bulan&&f.bulan)describe.push('Bulan '+escapeHtml(f.bulan));
+  if(f.enabled.tanggal&&f.tanggal)describe.push('Tanggal '+escapeHtml(f.tanggal));
+  const types=Object.keys(f.jenis||{}).filter(k=>f.jenis[k]); if(types.length)describe.push(types.map(x=>x[0].toUpperCase()+x.slice(1)).join(', '));
+  const list=tx.map(t=>{
+    const d=new Date(t.created_at), cls=t.jenis==='pemasukan'?'in':t.jenis==='pengeluaran'?'out':'muted';
+    const sign=t.jenis==='pemasukan'?'+':t.jenis==='pengeluaran'?'-':'HUTANG · ';
+    const debtStatus=t.jenis==='hutang'?(t.status==='lunas'?' · ✓ LUNAS':' · BELUM LUNAS'):'';
+    const debtDetails=t.jenis==='hutang'?`<div class="muted">${t.debtType==='saya'?'Hutang Saya':'Hutang Orang Lain'} · Keperluan: ${escapeHtml(t.keperluan||'-')}</div>`:'';
+    return `<div class="history"><div class="historytop"><div class="itemname">${escapeHtml(t.namaPihak||t.keterangan||'Transaksi')}<div class="muted">${dateLabel(t.created_at)} · ${d.toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'})} · ${escapeHtml(String(t.jenis||'').toUpperCase())}${debtStatus}</div>${debtDetails}</div><div class="${cls}">${sign}${rup(t.nominal)}</div></div><button class="btn small danger" onclick="delTx('${escapeHtml(t.id)}')">HAPUS</button></div>`;
+  }).join('');
+  const total=tx.reduce((n,t)=>n+(t.jenis==='pemasukan'?Number(t.nominal):t.jenis==='pengeluaran'?-Number(t.nominal):0),0);
+  A.innerHTML=`<main class="page"><button class="back" onclick="backToHistoryDates()">← Kembali ke Daftar Tanggal</button><div class="card"><div class="history-heading"><h2>HASIL FILTER RIWAYAT</h2><div class="history-filter-wrap"><button class="history-gear" title="Ubah filter" onclick="toggleHistoryFilter()">⚙️</button><div id="historyFilterMenu" class="history-filter-menu" ${S.historyFilterOpen?'':'hidden'}>${historyFilterMenuHtml()}</div></div></div>${describe.length?`<div class="history-filter-summary">${describe.join(' · ')}</div>`:'<div class="history-filter-summary">Semua riwayat</div>'}${list||'<div class="empty">Tidak ada riwayat yang sesuai dengan filter.</div>'}${tx.length?`<div class="balance"><small>Total bersih pemasukan dan pengeluaran sesuai filter</small>${rup(total)}</div>`:''}<div class="history-current-balance"><span>Saldo Saat Ini</span><strong>${rup(bal())}</strong></div></div></main>`;
+}
+function backToHistoryDates(){S.historyFilterApplied=false;S.historyFilterOpen=false;S.historyFilterDraft=JSON.parse(JSON.stringify(S.historyFilterActive||blankHistoryFilter()));S.screen='hall';render();}
+
+function chooseHistoryDate(key){S.historyDate=key;S.historyType='semua';S.screen='hdetail';render();}
 
 function historyDateMenu(){
-  let label=dateLabel(S.historyDate+'T12:00:00');
-  A.innerHTML=`<main class="page"><button class="back" onclick="S.screen='hall';render()">← Daftar Tanggal</button><div class="card"><h2>RIWAYAT TANGGAL</h2><div class="notice">${label}</div><div class="history-actions">
-  <button class="btn" onclick="openHistoryDate('semua','${S.historyDate}')">RIWAYAT KESELURUHAN</button>
-  <button class="btn success" onclick="openHistoryDate('pemasukan','${S.historyDate}')">RIWAYAT PEMASUKAN</button>
-  <button class="btn danger" onclick="openHistoryDate('pengeluaran','${S.historyDate}')">RIWAYAT PENGELUARAN</button>
-  <button class="btn secondary" onclick="openHistoryDate('hutang','${S.historyDate}')">RIWAYAT HUTANG</button>
-  </div></div></main>`;
+  const key=S.historyDate;
+  const label=dateLabel(key+'T12:00:00');
+  // Tampilkan hanya kategori yang memiliki transaksi pada tanggal terpilih.
+  const dayTx=(S.tx||[]).filter(t=>dateKey(t.created_at)===key);
+  const has=jenis=>dayTx.some(t=>t.jenis===jenis);
+  let choices='';
+  if(dayTx.length){
+    choices+=`<button class="btn" onclick="openHistoryDate('semua','${key}')">RIWAYAT KESELURUHAN</button>`;
+    if(has('pemasukan')) choices+=`<button class="btn success" onclick="openHistoryDate('pemasukan','${key}')">RIWAYAT PEMASUKAN</button>`;
+    if(has('pengeluaran')) choices+=`<button class="btn danger" onclick="openHistoryDate('pengeluaran','${key}')">RIWAYAT PENGELUARAN</button>`;
+    if(has('hutang')) choices+=`<button class="btn secondary" onclick="openHistoryDate('hutang','${key}')">RIWAYAT HUTANG</button>`;
+  } else {
+    choices='<div class="empty">Belum ada riwayat transaksi pada tanggal ini.</div>';
+  }
+  A.innerHTML=`<main class="page"><button class="back" onclick="S.screen='hall';render()">← Daftar Tanggal</button><div class="card"><h2>RIWAYAT TANGGAL</h2><div class="notice">${label}</div>${dayTx.length?`<div class="history-actions">${choices}</div>`:choices}</div></main>`;
 }
 
 function openHistoryDate(type,key){S.historyType=type;S.historyDate=key;S.screen='hdetail';render();}
@@ -2186,6 +2405,7 @@ function addDebtScreen(){
     <div class="debt-actions"><button class="btn success small" onclick="markDebtPaid('${e(t.id)}')">Lunas ✓</button><button class="btn danger small" onclick="deleteDebt('${e(t.id)}')">Hapus</button></div>
   </div>`).join('');
   A.innerHTML=`<main class="page">
+    <button type="button" class="back account-back" onclick="navigateBack()"><span aria-hidden="true">←</span><span>Kembali</span></button>
     <div class="card compact-form">
       <h2>CATAT HUTANG</h2>
       <div class="debt-type-switch">
@@ -2250,18 +2470,24 @@ function historyDetail(){
   }).join('');
 
   if(type==='semua'){
-    const incomes=all.filter(t=>t.jenis==='pemasukan');
-    const expenses=all.filter(t=>t.jenis==='pengeluaran');
-    const paidDebts=all.filter(t=>t.jenis==='hutang'&&t.status==='lunas');
+    // Gabungkan semua kategori yang benar-benar memiliki transaksi pada tanggal terpilih.
+    // Urutan konsisten berdasarkan waktu transaksi, tanpa mengubah data aslinya.
+    const sortByTime=items=>items.slice().sort((a,b)=>new Date(a.created_at||0)-new Date(b.created_at||0));
+    const incomes=sortByTime(all.filter(t=>t.jenis==='pemasukan'));
+    const expenses=sortByTime(all.filter(t=>t.jenis==='pengeluaran'));
+    const debts=sortByTime(all.filter(t=>t.jenis==='hutang'));
     const sum=items=>items.reduce((n,t)=>n+Number(t.nominal||0),0);
-    const section=(heading,subheading,items,totalLabel)=>`<section class="history-summary-section"><h3>${heading}</h3><h4>${subheading}</h4>${makeList(items)||'<div class="empty">Belum ada catatan.</div>'}<div class="balance" style="padding:10px 0"><small>${totalLabel}</small>${rup(sum(items))}</div></section>`;
-    A.innerHTML=`<main class="page"><button class="back" onclick="S.screen='hmenu';render()">← Pilih Jenis Riwayat</button><div class="card"><h2>${title}</h2><div class="notice">${label}</div>${section('PEMASUKAN','Semua Pemasukan',incomes,'Total Pemasukan')}${section('PENGELUARAN','Semua Pengeluaran',expenses,'Total Pengeluaran')}${section('HUTANG YANG LUNAS','Semua Hutang yang Lunas',paidDebts,'Total Hutang yang Lunas')}</div></main>`;
+    const section=(heading,subheading,items,totalLabel)=>items.length?`<section class="history-summary-section"><h3>${heading}</h3><h4>${subheading}</h4>${makeList(items)}<div class="balance" style="padding:10px 0"><small>${totalLabel}</small>${rup(sum(items))}</div></section>`:'';
+    const content=section('PEMASUKAN','Semua Pemasukan',incomes,'Total Pemasukan')+
+      section('PENGELUARAN','Semua Pengeluaran',expenses,'Total Pengeluaran')+
+      section('HUTANG','Semua Hutang',debts,'Total Hutang');
+    A.innerHTML=`<main class="page"><button class="back" onclick="S.screen='hall';render()">← Daftar Tanggal</button><div class="card"><h2>${title}</h2><div class="notice">${label}</div>${content||'<div class="empty">Tidak ada transaksi pada tanggal ini.</div>'}<div class="history-current-balance"><span>Saldo Saat Ini</span><strong>${rup(bal())}</strong></div></div></main>`;
     return;
   }
 
   let total=arr.reduce((n,t)=>n+Number(t.nominal),0);
   let list=makeList(arr);
-  A.innerHTML=`<main class="page"><button class="back" onclick="S.screen='hmenu';render()">← Pilih Jenis Riwayat</button><div class="card"><h2>${title}</h2><div class="notice">${label}</div>${list||'<div class="empty">Belum ada catatan untuk kategori ini pada tanggal tersebut.</div>'}<div class="balance" style="padding:10px 0"><small>Total nominal tercatat</small>${rup(total)}</div></div></main>`;
+  A.innerHTML=`<main class="page"><button class="back" onclick="S.screen='hall';render()">← Daftar Tanggal</button><div class="card"><h2>${title}</h2><div class="notice">${label}</div>${list||'<div class="empty">Belum ada catatan untuk kategori ini pada tanggal tersebut.</div>'}<div class="balance" style="padding:10px 0"><small>Total nominal tercatat</small>${rup(total)}</div><div class="history-current-balance"><span>Saldo Saat Ini</span><strong>${rup(bal())}</strong></div></div></main>`;
 }
 
 async function delTx(id){
@@ -2310,11 +2536,7 @@ function accounts(){
 
   <main class="page">
 
-  <button
-    class="back"
-    onclick="S.screen='dash';render()">
-    ← Menu Utama
-  </button>
+  <button type="button" class="back account-back" onclick="navigateBack()"><span aria-hidden="true">←</span><span>Kembali</span></button>
 
   <div class="card">
 
@@ -2436,11 +2658,7 @@ function edit(){
 
   <main class="page">
 
-  <button
-    class="back"
-    onclick="S.screen='dash';render()">
-    ← Menu Utama
-  </button>
+  <button type="button" class="back account-back" onclick="navigateBack()"><span aria-hidden="true">←</span><span>Kembali</span></button>
 
 
   <div class="card">
@@ -2671,6 +2889,38 @@ try{
   }catch(__){}
 
 }
+
+
+
+/* Tutup pop-up saat area di luar menu ditekan, tanpa mengganggu kontrol di dalamnya. */
+(function installPopupOutsideHandler(){
+  if(window.__keuanganPopupOutsideHandlerInstalled) return;
+  window.__keuanganPopupOutsideHandlerInstalled=true;
+  document.addEventListener('click',function(event){
+    const target=event.target;
+    if(!(target instanceof Element)) return;
+
+    const quickMenu=document.querySelector('.quick-menu');
+    if(quickMenu && !target.closest('.quick-menu-wrap')){
+      if(typeof S!=='undefined' && S.quickMenu!==-1){
+        S.quickMenu=-1;
+        if(typeof render==='function') render();
+      }
+      return;
+    }
+
+    const filterMenu=document.getElementById('historyFilterMenu');
+    if(filterMenu && !filterMenu.hidden && !target.closest('.history-filter-wrap')){
+      if(typeof S!=='undefined') S.historyFilterOpen=false;
+      if(typeof render==='function') render();
+      return;
+    }
+
+    document.querySelectorAll('.unit-picker-menu.open').forEach(function(menu){
+      if(!target.closest('.unit-picker')) menu.classList.remove('open');
+    });
+  },false);
+})();
 
 </script>
 </body>
